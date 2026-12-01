@@ -1,0 +1,2 @@
+Addition: a+b+10
+Subtraction: a-b-10
